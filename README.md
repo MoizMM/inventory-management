@@ -75,3 +75,50 @@ InventoryManagement/
             ├── application.properties       # MySQL database connection configuration
             └── static/
                 └── index.html               # Embedded web dashboard UI
+
+
+## 🚀 Getting Started (Run Locally)
+
+### Prerequisites
+- **Java JDK** (`java -version`)
+- **Apache Maven** (`mvn -version`)
+- **MySQL Server** (`mysql --version`)
+
+### Steps
+1. **Clone the repository**
+   ```bash
+   git clone [https://github.com/MoizMM/inventory-management.git](https://github.com/MoizMM/inventory-management.git)
+   cd inventory-management/InventoryManagement
+   ```
+
+2. **Create the MySQL database**
+   ```sql
+   CREATE DATABASE inventory_management;
+   ```
+
+3. **Configure your MySQL credentials**
+   Open `src/main/resources/application.properties` and update your database password:
+   ```properties
+   spring.datasource.url=jdbc:mysql://localhost:3306/inventory_management
+   spring.datasource.username=root
+   spring.datasource.password=YOUR_MYSQL_PASSWORD
+   ```
+
+4. **Run the application**
+   ```bash
+   mvn spring-boot:run
+   ```
+
+5. **Open the web dashboard**
+   Go to `http://localhost:8080` in your browser.
+
+---
+
+## 👤 Author
+
+- **Muhammad Moiz Mirza** – [@MoizMM](https://github.com/MoizMM)
+
+
+
+   
+                
