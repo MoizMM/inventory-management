@@ -75,7 +75,7 @@ InventoryManagement/
             ├── application.properties       # MySQL database connection configuration
             └── static/
                 └── index.html               # Embedded web dashboard UI
-
+```
 
 ## 🚀 Getting Started (Run Locally)
 
@@ -84,7 +84,9 @@ InventoryManagement/
 - **Apache Maven** (`mvn -version`)
 - **MySQL Server** (`mysql --version`)
 
-### Steps
+
+
+
 1. **Clone the repository**
    ```bash
    git clone [https://github.com/MoizMM/inventory-management.git](https://github.com/MoizMM/inventory-management.git)
